@@ -1,0 +1,4 @@
+Harga Barang: Rp 100.000
+PPN: Rp 11.000
+PPh23: Rp 2.000
+Total: Rp 113.000

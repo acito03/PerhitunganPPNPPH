@@ -1,0 +1,3 @@
+Harga Barang: Rp 100000.0 
+PPN: Rp 11000.0
+Total: Rp 111000.0

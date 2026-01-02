@@ -1,0 +1,4 @@
+Harga Barang: Rp 100000.0 
+PPN: Rp 11000.0
+PPH23: Rp 2000.0
+Total: Rp 113000.0 
